@@ -46,17 +46,17 @@ En la actualidad, el proyecto consta de cuatro clases:
 Es responsabilidad del arquitecto realizar los test de cada clase en su versión inicial
 
 ## Las posibles ampliaciones podrían ser las siguientes:
-### Point
+### [Point](Point)
 * Aumentar a una tercera coordenada
 * Limitar los límites posibles: 0..100, -10..+10 ...
 * Poder modificar las coordenadas
-### User
+### [User](User)
 * Presentar el nombre en mayúsculas
 * Incluir métodos con otras formas de presentar el nombre completo
 * Permitir nombres compuestos, separados por blancos y controlar las mayúsculas y minúsculas
-### DecimalCollection
+### [DecimalCollection](DecimalCollection)
 * Incluir métodos como menor, multiplicar, tamaño, media...
-### Fraction
+### [Fraction](Fraction )
 * Incluir métodos como isPropia, isImpropia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
 * Incluir el método isEquivalente. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
 * Incluir métodos para comparar fracciones: mayor, menor
