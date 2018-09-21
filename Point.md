@@ -1,4 +1,3 @@
-# Point 
 maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades
 
 ## Ampliaciones:
