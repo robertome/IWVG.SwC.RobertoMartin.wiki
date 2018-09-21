@@ -6,7 +6,7 @@ Se parte de un proyecto ya desarrollado, y se pretende realizar una ampliación 
 ## Como realizar las mejoras
 Se asignarán [tickets/issues](../issues) a cada desarrollador.
 
-El desarrollador deberá mover el ticket/issue en el tablero para ver que con que está cada desarrollador.
+El desarrollador deberá mover el ticket/issue en el [tablero](https://github.com/robertome/IWVG.SwC.RobertoMartin/projects/2) para ver que con que está cada desarrollador.
 
 El desarrollador creará una rama nueva llamada issue#numero_ticket, donde realizará los oportunos commits en su repositorio local. Éstas nuevas ramas partirán de la rama `develop`. Para ello asegurarse de tener actualizada la rama `develop` con la última versión del repositorio remoto antes de crear la nueva rama.
 ```
@@ -35,7 +35,7 @@ git push origin develop
 No olvidar cerrar el ticket/issue en el tablero para que el arquitecto sepa que se ha terminado la tarea.
 
 # Donde gestionar las mejoras
-Desde la pestaña de [Projects](../projects) en github aparecerá el listado de tickets/issues que tendra cada desarrollador.
+Desde la pestaña de [Projects](https://github.com/robertome/IWVG.SwC.RobertoMartin/projects/2) en github aparecerá el listado de tickets/issues que tendra cada desarrollador.
 
 En la actualidad, el proyecto consta de cuatro clases:
 
