@@ -39,10 +39,10 @@ Desde la pestaña de [Projects](../projects) en github aparecerá el listado de 
 
 En la actualidad, el proyecto consta de cuatro clases:
 
-* Point, maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades
-* User, almacena un identificador, el nombre y apellido, controlando el formato del mismo y mostrando diferentes representaciones
-* DecimalCollection, maneja una colección de valores decimales de tipo double
-* Fraction, maneja fracciones matemáticas
+* [Point](Point), maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades
+* [User](User), almacena un identificador, el nombre y apellido, controlando el formato del mismo y mostrando diferentes representaciones
+* [DecimalCollection](DecimalCollection), maneja una colección de valores decimales de tipo double
+* [Fraction](Fraction), maneja fracciones matemáticas
 Es responsabilidad del arquitecto realizar los test de cada clase en su versión inicial
 
 ## Las posibles ampliaciones podrían ser las siguientes:
@@ -56,7 +56,7 @@ Es responsabilidad del arquitecto realizar los test de cada clase en su versión
 * Permitir nombres compuestos, separados por blancos y controlar las mayúsculas y minúsculas
 ### [DecimalCollection](DecimalCollection)
 * Incluir métodos como menor, multiplicar, tamaño, media...
-### [Fraction](Fraction )
+### [Fraction](Fraction)
 * Incluir métodos como isPropia, isImpropia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
 * Incluir el método isEquivalente. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
 * Incluir métodos para comparar fracciones: mayor, menor
